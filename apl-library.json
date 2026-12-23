@@ -1,0 +1,20 @@
+{
+  "name": "agento11y_langchain",
+  "package": "agento11y-langchain",
+  "version": "1.0.0",
+  "title": "مكتبة agento11y_langchain للغة APL",
+  "description": "مكتبة agento11y_langchain للغة APL. كلمات عربية للغة APL تلف حزمة agento11y_langchain.",
+  "entry": "agento11y_langchain_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agento11y-langchain"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agento11y_langchain"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agento11y_langchain"
+}
