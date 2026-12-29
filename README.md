@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة agento11y_langchain للغة APL
 
 مكتبة agento11y_langchain للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agento11y_langchain`.
